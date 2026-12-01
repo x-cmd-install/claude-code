@@ -14,12 +14,12 @@ x install claude-code
 
 ## Code insight
 
-Total: **52,420** lines of code across **3332** files in the top 5 languages.
+Total: **52,905** lines of code across **3346** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 46,159 | 32,264 | 9,182 | 3293 |
-| Xml | 2,650 | 0 | 0 | 1 |
+| TypeScript | 46,455 | 32,427 | 9,221 | 3307 |
+| Xml | 2,839 | 0 | 0 | 1 |
 | Sh | 1,201 | 461 | 135 | 5 |
 | Hcl | 1,013 | 212 | 162 | 8 |
 | Tsx | 935 | 332 | 147 | 25 |
@@ -32,51 +32,43 @@ Total: **52,420** lines of code across **3332** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v2.1.332` (2026-11-25)
-- **Last commit**: 2026-11-30
+- **Latest**: `v2.1.333` (2026-11-30)
+- **Last commit**: 2026-12-01
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 157,568 · **Forks**: 25,111 · **Open issues**: 109,670 · **Contributors**: 71
+- **Stars**: 157,754 · **Forks**: 25,132 · **Open issues**: 109,924 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 271 · **Merged PRs**: 207 · **Open PRs**: 629 · **Closed issues**: 94209 · **Open issues**: 15461 · **Commits**: 1187
+- **Releases**: 272 · **Merged PRs**: 208 · **Open PRs**: 628 · **Closed issues**: 94515 · **Open issues**: 15409 · **Commits**: 1199
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 15 | 4 | 1 | 1488 | 5092 | 222 |
-| last60d | 2026-10-01 | 40 | 8 | 1 | 3909 | 10229 | 275 |
-| 90d | 2026-09-01 | 67 | 45 | 3 | 8361 | 13166 | 420 |
-| last180d | 2026-06-03 | 100 | 51 | 120 | 32504 | 14489 | 509 |
-| 360d | 2025-12-05 | 100 | 97 | 607 | 81703 | 15294 | 751 |
-| last720d | 2024-12-10 | 100 | 207 | 629 | 94199 | 15461 | 1187 |
+| 30d | 2026-11-01 | 15 | 4 | 0 | 1474 | 5194 | 233 |
+| last60d | 2026-10-02 | 40 | 9 | 0 | 3985 | 10147 | 286 |
+| 90d | 2026-09-02 | 66 | 46 | 2 | 8411 | 13070 | 431 |
+| last180d | 2026-06-04 | 100 | 52 | 116 | 32518 | 14438 | 520 |
+| 360d | 2025-12-06 | 100 | 97 | 606 | 81939 | 15241 | 762 |
+| last720d | 2024-12-11 | 100 | 208 | 628 | 94505 | 15409 | 1199 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [claude-darwin-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-darwin-arm64.tar.gz) | 163.4 MiB | `native/darwin/arm64` |
-| [claude-darwin-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-darwin-x64.tar.gz) | 170.7 MiB | `native/darwin/x64` |
-| [claude-linux-arm64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-linux-arm64-musl.tar.gz) | 164.4 MiB | `native/linux/arm64/musl` |
-| [claude-linux-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-linux-arm64.tar.gz) | 172.1 MiB | `native/linux/arm64` |
-| [claude-linux-x64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-linux-x64-musl.tar.gz) | 167.2 MiB | `native/unknown` |
-| [claude-linux-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-linux-x64.tar.gz) | 175.5 MiB | `native/unknown` |
-| [claude-win32-arm64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-win32-arm64.zip) | 171.7 MiB | `native/win/arm64` |
-| [claude-win32-x64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.332/claude-win32-x64.zip) | 175.8 MiB | `native/win/x64` |
-| [SHASUMS256.txt](https://github.com/anthropics/claude-code/releases/download/v2.1.332/SHASUMS256.txt) | 734 B | `other` |
-| [SHASUMS256.txt.sig](https://github.com/anthropics/claude-code/releases/download/v2.1.332/SHASUMS256.txt.sig) | 833 B | `other` |
-
-## Distribution status
-
-Reported by **20** distros on [repology.org](https://repology.org/project/claude-code). **7** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Nix unstable | `2.1.332` | ✅ latest |
+| [claude-darwin-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-darwin-arm64.tar.gz) | 169.0 MiB | `native/darwin/arm64` |
+| [claude-darwin-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-darwin-x64.tar.gz) | 176.5 MiB | `native/darwin/x64` |
+| [claude-linux-arm64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-linux-arm64-musl.tar.gz) | 169.0 MiB | `native/linux/arm64/musl` |
+| [claude-linux-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-linux-arm64.tar.gz) | 176.5 MiB | `native/linux/arm64` |
+| [claude-linux-x64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-linux-x64-musl.tar.gz) | 171.8 MiB | `native/unknown` |
+| [claude-linux-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-linux-x64.tar.gz) | 179.9 MiB | `native/unknown` |
+| [claude-win32-arm64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-win32-arm64.zip) | 176.7 MiB | `native/win/arm64` |
+| [claude-win32-x64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.333/claude-win32-x64.zip) | 181.0 MiB | `native/win/x64` |
+| [SHASUMS256.txt](https://github.com/anthropics/claude-code/releases/download/v2.1.333/SHASUMS256.txt) | 734 B | `other` |
+| [SHASUMS256.txt.sig](https://github.com/anthropics/claude-code/releases/download/v2.1.333/SHASUMS256.txt.sig) | 833 B | `other` |
 
 ## Improve this data
 
@@ -87,4 +79,4 @@ Install metadata for claude-code lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T10:05:45Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:33:39Z._
