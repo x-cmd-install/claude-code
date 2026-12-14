@@ -38,22 +38,22 @@ Total: **54,746** lines of code across **3367** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 159,137 · **Forks**: 25,154 · **Open issues**: 113,368 · **Contributors**: 71
+- **Stars**: 159,258 · **Forks**: 25,171 · **Open issues**: 113,661 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 281 · **Merged PRs**: 209 · **Open PRs**: 622 · **Closed issues**: 101876 · **Open issues**: 11492 · **Commits**: 1272
+- **Releases**: 281 · **Merged PRs**: 209 · **Open PRs**: 622 · **Closed issues**: 102266 · **Open issues**: 11395 · **Commits**: 1272
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-13 | 18 | 4 | 1 | 1519 | 5542 | 194 |
-| last60d | 2026-10-14 | 40 | 8 | 1 | 6963 | 7546 | 333 |
-| 90d | 2026-09-14 | 65 | 39 | 3 | 13011 | 9197 | 403 |
-| last180d | 2026-06-16 | 100 | 53 | 99 | 36574 | 10492 | 576 |
-| 360d | 2025-12-18 | 100 | 94 | 583 | 88068 | 11296 | 817 |
-| last720d | 2024-12-23 | 100 | 209 | 622 | 101865 | 11492 | 1272 |
+| 30d | 2026-11-14 | 17 | 4 | 1 | 1350 | 5615 | 194 |
+| last60d | 2026-10-15 | 38 | 8 | 1 | 7033 | 7398 | 333 |
+| 90d | 2026-09-15 | 64 | 38 | 3 | 13211 | 9083 | 403 |
+| last180d | 2026-06-17 | 100 | 52 | 99 | 36693 | 10389 | 576 |
+| 360d | 2025-12-19 | 100 | 94 | 583 | 88211 | 11196 | 817 |
+| last720d | 2024-12-24 | 100 | 209 | 622 | 102255 | 11394 | 1272 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for claude-code lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261213.yml` · 2026-12-13T13:56:25Z._
+_Snapshot: `data/card/261214.yml` · 2026-12-14T15:04:57Z._
