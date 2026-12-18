@@ -14,15 +14,15 @@ x install claude-code
 
 ## 代码洞察
 
-合计: **54,938** 行代码（覆盖前 5 种语言、共 **3373** 个文件）。
+合计: **55,550** 行代码（覆盖前 5 种语言、共 **3386** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| TypeScript | 48,150 | 32,832 | 9,450 | 3334 |
-| Xml | 3,177 | 0 | 0 | 1 |
+| TypeScript | 49,292 | 32,982 | 9,807 | 3346 |
+| Xml | 2,555 | 0 | 0 | 1 |
 | Sh | 1,201 | 461 | 135 | 5 |
+| Tsx | 1,027 | 347 | 167 | 26 |
 | Hcl | 1,013 | 212 | 162 | 8 |
-| Tsx | 935 | 332 | 147 | 25 |
 
 ## 源代码
 
@@ -32,43 +32,43 @@ x install claude-code
 
 ## 发布
 
-- **最新版本**: `v2.1.348` (2026-12-15)
-- **最近提交**: 2026-12-15
+- **最新版本**: `v2.1.352` (2026-12-17)
+- **最近提交**: 2026-12-17
 - **Release 含资产**: 10 个
 
 ## 流行度
 
-- **Star**: 159,455 · **Fork**: 25,170 · **开放 issue**: 114,416 · **贡献者**: 71
+- **Star**: 159,547 · **Fork**: 24,775 · **开放 issue**: 114,921 · **贡献者**: 71
 
 ## 累计统计
 
-- **发布数**: 283 · **已合并 PR**: 209 · **开放 PR**: 621 · **已关闭 issue**: 102710 · **开放 issue**: 11706 · **提交数**: 1286
+- **发布数**: 287 · **已合并 PR**: 209 · **开放 PR**: 619 · **已关闭 issue**: 102993 · **开放 issue**: 11928 · **提交数**: 1302
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 19 | 4 | 1 | 1388 | 5897 | 208 |
-| last60d | 2026-10-17 | 38 | 8 | 1 | 7071 | 7615 | 347 |
-| 90d | 2026-09-17 | 64 | 35 | 2 | 13076 | 9329 | 417 |
-| last180d | 2026-06-19 | 100 | 51 | 99 | 36711 | 10686 | 590 |
-| 360d | 2025-12-21 | 100 | 94 | 581 | 88447 | 11500 | 831 |
-| last720d | 2024-12-26 | 100 | 209 | 621 | 102699 | 11706 | 1286 |
+| 30d | 2026-11-18 | 21 | 4 | 1 | 1288 | 6001 | 224 |
+| last60d | 2026-10-19 | 41 | 8 | 1 | 6932 | 7749 | 363 |
+| 90d | 2026-09-19 | 64 | 29 | 2 | 13091 | 9472 | 433 |
+| last180d | 2026-06-21 | 100 | 51 | 95 | 36723 | 10908 | 606 |
+| 360d | 2025-12-23 | 100 | 94 | 577 | 88558 | 11719 | 847 |
+| last720d | 2024-12-28 | 100 | 209 | 619 | 102982 | 11928 | 1302 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [claude-darwin-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-darwin-arm64.tar.gz) | 143.6 MiB | `native/darwin/arm64` |
-| [claude-darwin-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-darwin-x64.tar.gz) | 144.5 MiB | `native/darwin/x64` |
-| [claude-linux-arm64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-arm64-musl.tar.gz) | 147.9 MiB | `native/linux/arm64/musl` |
-| [claude-linux-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-arm64.tar.gz) | 152.6 MiB | `native/linux/arm64` |
-| [claude-linux-x64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-x64-musl.tar.gz) | 145.5 MiB | `native/unknown` |
-| [claude-linux-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-linux-x64.tar.gz) | 150.4 MiB | `native/unknown` |
-| [claude-win32-arm64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-win32-arm64.zip) | 152.0 MiB | `native/win/arm64` |
-| [claude-win32-x64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.348/claude-win32-x64.zip) | 152.2 MiB | `native/win/x64` |
-| [SHASUMS256.txt](https://github.com/anthropics/claude-code/releases/download/v2.1.348/SHASUMS256.txt) | 734 B | `other` |
-| [SHASUMS256.txt.sig](https://github.com/anthropics/claude-code/releases/download/v2.1.348/SHASUMS256.txt.sig) | 833 B | `other` |
+| [claude-darwin-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-arm64.tar.gz) | 146.0 MiB | `native/darwin/arm64` |
+| [claude-darwin-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-darwin-x64.tar.gz) | 146.9 MiB | `native/darwin/x64` |
+| [claude-linux-arm64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-arm64-musl.tar.gz) | 150.3 MiB | `native/linux/arm64/musl` |
+| [claude-linux-arm64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-arm64.tar.gz) | 155.1 MiB | `native/linux/arm64` |
+| [claude-linux-x64-musl.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-x64-musl.tar.gz) | 147.9 MiB | `native/unknown` |
+| [claude-linux-x64.tar.gz](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-linux-x64.tar.gz) | 152.7 MiB | `native/unknown` |
+| [claude-win32-arm64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-win32-arm64.zip) | 154.4 MiB | `native/win/arm64` |
+| [claude-win32-x64.zip](https://github.com/anthropics/claude-code/releases/download/v2.1.352/claude-win32-x64.zip) | 155.1 MiB | `native/win/x64` |
+| [SHASUMS256.txt](https://github.com/anthropics/claude-code/releases/download/v2.1.352/SHASUMS256.txt) | 734 B | `other` |
+| [SHASUMS256.txt.sig](https://github.com/anthropics/claude-code/releases/download/v2.1.352/SHASUMS256.txt.sig) | 833 B | `other` |
 
 ## 改进这些数据
 
@@ -79,4 +79,4 @@ claude-code 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261216.yml` · 2026-12-16T13:10:06Z._
+_数据快照: `data/card/261218.yml` · 2026-12-18T06:18:44Z._
