@@ -14,11 +14,11 @@ x install claude-code
 
 ## Code insight
 
-Total: **55,071** lines of code across **3396** files in the top 5 languages.
+Total: **55,178** lines of code across **3402** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 49,600 | 33,119 | 9,852 | 3356 |
+| TypeScript | 49,707 | 33,156 | 9,866 | 3362 |
 | Xml | 1,748 | 0 | 0 | 1 |
 | Sh | 1,222 | 462 | 138 | 5 |
 | Tsx | 1,026 | 347 | 167 | 26 |
@@ -33,27 +33,27 @@ Total: **55,071** lines of code across **3396** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.1.358` (2026-12-24)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 10
 
 ## Popularity
 
-- **Stars**: 160,849 · **Forks**: 24,909 · **Open issues**: 117,150 · **Contributors**: 71
+- **Stars**: 160,954 · **Forks**: 24,916 · **Open issues**: 117,381 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 293 · **Merged PRs**: 210 · **Open PRs**: 603 · **Closed issues**: 104945 · **Open issues**: 12205 · **Commits**: 1339
+- **Releases**: 293 · **Merged PRs**: 210 · **Open PRs**: 601 · **Closed issues**: 105093 · **Open issues**: 12288 · **Commits**: 1342
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 22 | 2 | 1 | 1346 | 6454 | 113 |
-| last60d | 2026-10-30 | 38 | 7 | 1 | 5952 | 8310 | 376 |
-| 90d | 2026-09-30 | 63 | 11 | 1 | 12321 | 9624 | 430 |
-| last180d | 2026-07-02 | 100 | 49 | 77 | 35130 | 11202 | 627 |
-| 360d | 2026-01-03 | 100 | 95 | 547 | 89572 | 11977 | 871 |
-| last720d | 2025-01-08 | 100 | 210 | 603 | 104934 | 12204 | 1339 |
+| 30d | 2026-11-30 | 22 | 2 | 1 | 1353 | 6516 | 116 |
+| last60d | 2026-10-31 | 37 | 7 | 1 | 5958 | 8378 | 379 |
+| 90d | 2026-10-01 | 62 | 11 | 1 | 12221 | 9669 | 433 |
+| last180d | 2026-07-03 | 100 | 49 | 75 | 34907 | 11276 | 630 |
+| 360d | 2026-01-04 | 100 | 95 | 542 | 89630 | 12055 | 874 |
+| last720d | 2025-01-09 | 100 | 210 | 601 | 105082 | 12287 | 1342 |
 
 ## Release assets
 
@@ -79,4 +79,4 @@ Install metadata for claude-code lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:45:22Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:20Z._
