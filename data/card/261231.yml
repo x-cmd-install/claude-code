@@ -1,0 +1,148 @@
+about:
+  description: "Claude Code is an agentic coding tool that lives in your terminal, understands your codebase, and helps you code faster by executing routine tasks, explaining complex code, and handling git workflows - all through natural language commands."
+  license: NOASSERTION
+  homepage: https://code.claude.com/docs/en/overview
+  head: 705f5bd
+  archived: false
+  latestVersion: "v2.1.358"
+  latestRelease: "v2.1.358"
+  latestPrerelease: ""
+  collectedAt: 2026-12-31T07:23:10Z
+timeline:
+  created: 2025-02-22
+  lastCommit: 2026-12-30
+  lastVersion: 2026-12-24
+  lastRelease: 2026-12-24
+  lastPrerelease: 
+popularity:
+  star: 161046
+  watcher: 928
+  fork: 24929
+  release: 293
+  contributor: 71
+  pullRequest: 1338
+  issue: 117588
+language:
+  TypeScript: 1832244
+  Shell: 13049
+  PowerShell: 5319
+  Dockerfile: 2507
+totalBytes: 1853119
+recent:
+  last30d:
+    since: 2026-12-01
+    release: 21
+    mergedPR: 2
+    openPR: 1
+    closedIssue: 1321
+    openIssue: 6532
+    commit: 117
+  last60d:
+    since: 2026-11-01
+    release: 36
+    mergedPR: 6
+    openPR: 1
+    closedIssue: 5982
+    openIssue: 8395
+    commit: 380
+  last90d:
+    since: 2026-10-02
+    release: 61
+    mergedPR: 11
+    openPR: 1
+    closedIssue: 12176
+    openIssue: 9660
+    commit: 434
+  last180d:
+    since: 2026-07-04
+    release: 100
+    mergedPR: 49
+    openPR: 75
+    closedIssue: 34836
+    openIssue: 11293
+    commit: 631
+  last360d:
+    since: 2026-01-05
+    release: 100
+    mergedPR: 94
+    openPR: 541
+    closedIssue: 89714
+    openIssue: 12076
+    commit: 875
+  last720d:
+    since: 2025-01-10
+    release: 100
+    mergedPR: 210
+    openPR: 601
+    closedIssue: 105267
+    openIssue: 12309
+    commit: 1343
+total:
+  release: 293
+  mergedPR: 210
+  openPR: 601
+  closedIssue: 105278
+  openIssue: 12310
+  commit: 1343
+---
+path: /home/runner/.x-repo/github.com/anthropics/claude-code
+collectedAt: 2026-12-31T07:23:14Z
+loc:
+  TypeScript:
+    code: 49707
+    comments: 33157
+    blanks: 9866
+    files: 3362
+  Xml:
+    code: 1748
+    comments: 0
+    blanks: 0
+    files: 1
+  Sh:
+    code: 1222
+    comments: 462
+    blanks: 138
+    files: 5
+  Tsx:
+    code: 1026
+    comments: 347
+    blanks: 167
+    files: 26
+  Hcl:
+    code: 1013
+    comments: 212
+    blanks: 162
+    files: 8
+  Json:
+    code: 259
+    comments: 0
+    blanks: 0
+    files: 14
+  PowerShell:
+    code: 111
+    comments: 49
+    blanks: 20
+    files: 2
+  Python:
+    code: 67
+    comments: 4
+    blanks: 12
+    files: 1
+  Dockerfile:
+    code: 25
+    comments: 64
+    blanks: 13
+    files: 2
+  Markdown:
+    code: 0
+    comments: 15183
+    blanks: 1302
+    files: 21
+total:
+  code: 55256
+  comments: 49497
+  blanks: 11687
+  files: 3442
+---
+
+---
