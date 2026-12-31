@@ -18,7 +18,7 @@ Total: **55,178** lines of code across **3402** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| TypeScript | 49,707 | 33,156 | 9,866 | 3362 |
+| TypeScript | 49,707 | 33,157 | 9,866 | 3362 |
 | Xml | 1,748 | 0 | 0 | 1 |
 | Sh | 1,222 | 462 | 138 | 5 |
 | Tsx | 1,026 | 347 | 167 | 26 |
@@ -38,22 +38,22 @@ Total: **55,178** lines of code across **3402** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 160,954 · **Forks**: 24,916 · **Open issues**: 117,381 · **Contributors**: 71
+- **Stars**: 161,046 · **Forks**: 24,929 · **Open issues**: 117,588 · **Contributors**: 71
 
 ## Totals (cumulative)
 
-- **Releases**: 293 · **Merged PRs**: 210 · **Open PRs**: 601 · **Closed issues**: 105093 · **Open issues**: 12288 · **Commits**: 1342
+- **Releases**: 293 · **Merged PRs**: 210 · **Open PRs**: 601 · **Closed issues**: 105278 · **Open issues**: 12310 · **Commits**: 1343
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 22 | 2 | 1 | 1353 | 6516 | 116 |
-| last60d | 2026-10-31 | 37 | 7 | 1 | 5958 | 8378 | 379 |
-| 90d | 2026-10-01 | 62 | 11 | 1 | 12221 | 9669 | 433 |
-| last180d | 2026-07-03 | 100 | 49 | 75 | 34907 | 11276 | 630 |
-| 360d | 2026-01-04 | 100 | 95 | 542 | 89630 | 12055 | 874 |
-| last720d | 2025-01-09 | 100 | 210 | 601 | 105082 | 12287 | 1342 |
+| 30d | 2026-12-01 | 21 | 2 | 1 | 1321 | 6532 | 117 |
+| last60d | 2026-11-01 | 36 | 6 | 1 | 5982 | 8395 | 380 |
+| 90d | 2026-10-02 | 61 | 11 | 1 | 12176 | 9660 | 434 |
+| last180d | 2026-07-04 | 100 | 49 | 75 | 34836 | 11293 | 631 |
+| 360d | 2026-01-05 | 100 | 94 | 541 | 89714 | 12076 | 875 |
+| last720d | 2025-01-10 | 100 | 210 | 601 | 105267 | 12309 | 1343 |
 
 ## Release assets
 
@@ -70,6 +70,14 @@ Total: **55,178** lines of code across **3402** files in the top 5 languages.
 | [SHASUMS256.txt](https://github.com/anthropics/claude-code/releases/download/v2.1.358/SHASUMS256.txt) | 734 B | `other` |
 | [SHASUMS256.txt.sig](https://github.com/anthropics/claude-code/releases/download/v2.1.358/SHASUMS256.txt.sig) | 833 B | `other` |
 
+## Distribution status
+
+Reported by **19** distros on [repology.org](https://repology.org/project/claude-code). **7** are ✅ on the latest upstream release, **12** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `2.1.358` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for claude-code lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `claude-code` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -79,4 +87,4 @@ Install metadata for claude-code lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:20:20Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:23:30Z._
